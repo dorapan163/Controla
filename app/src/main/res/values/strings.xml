@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">智控 S3</string>
+    <string name="notification_channel_capture">屏幕视觉捕获</string>
+    <string name="notification_channel_capture_desc">用于 ESP32-S3 视觉闭环自动化捕获当前屏幕帧</string>
+    <string name="notification_capture_title">智控 S3 视觉引擎运行中</string>
+    <string name="notification_capture_text">正在为本地大模型提供屏幕视觉输入帧</string>
+    <string name="tab_console">控制台</string>
+    <string name="tab_bridge">硬件桥</string>
+    <string name="tab_models">模型</string>
+    <string name="tab_logs">记录</string>
+    <string name="cd_esp32_hero">ESP32-S3 通过 Type-C 连接 Android 设备的硬件示意图</string>
+    <string name="cd_usb_status">USB 连接状态指示</string>
+    <string name="cd_capture_preview">当前屏幕捕获帧预览</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "智控 S3",
+  "description": "通过 ESP32-S3 USB-C HID 硬件桥与本地部署多模态大模型（Ollama/vLLM/LM Studio）对 Android 设备进行闭环视觉自动化操作。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
